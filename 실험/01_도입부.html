@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>강호군웅록 · 1화 도입부 문체 비교</title>
+<style>
+:root{color-scheme:dark;--bg:#000;--ink:#fff;--sub:#b1bdb7;--line:#303936;--accent:#a2dfc8;--on:#10261e;--bar:#0b1210;--gold:#e6c193;--size:18px;--serif:"Noto Serif CJK KR","NanumMyeongjo",Batang,serif}
+:root.light{color-scheme:light;--bg:#fffef9;--ink:#202e2a;--sub:#5c6961;--line:#d5dbd4;--accent:#165544;--on:#fff;--bar:#f4f5ee;--gold:#8b412d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+header,nav,main,details{width:min(94%,1580px);margin:auto}
+header,nav,nav div,header div{display:flex;align-items:center}
+header,nav{justify-content:space-between;gap:10px}
+header{padding:25px 0 21px}
+header div{gap:15px}
+.seal{border:1px solid #d8795e;background:#923e2f;color:#ffead0;border-radius:3px;line-height:1.1;padding:5px;font-family:var(--serif)}
+h1{margin:0;font:700 clamp(19px,2vw,26px)/1.35 var(--serif);letter-spacing:-.04em}
+h1 small{display:block;color:var(--gold);font:600 12px/1.7 "Malgun Gothic",sans-serif;letter-spacing:.13em}
+header>span{font-size:13px;color:var(--sub)}
+.toolbar{background:var(--bar);border-block:1px solid var(--line);position:sticky;top:0;z-index:1}
+nav{padding:10px 0;flex-wrap:wrap}
+nav div{gap:5px}
+button{background:transparent;color:var(--ink);cursor:pointer;padding:8px 15px;border-radius:7px;border:1px solid transparent;font:600 14px/1.45 "Malgun Gothic",sans-serif;min-width:42px}
+button:hover,button:focus-visible{border-color:var(--accent)}
+button[aria-pressed=true]{background:var(--accent);color:var(--on)}
+.tools button{font-size:13px;color:var(--sub);padding-inline:10px;border-color:var(--line)}
+button:disabled{opacity:.4;cursor:default}
+main{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:clamp(20px,2.4vw,44px);padding:34px 0 0}
+article{min-width:0;grid-row:span 4;display:grid;grid-template-rows:subgrid}
+article[hidden]{display:none}
+h2{font:600 25px/1.2 var(--serif);color:var(--gold);margin:0 0 24px;display:flex;align-items:center;gap:16px}
+h2:after{content:"";height:1px;flex:1;background:var(--line)}
+section{font:var(--size)/1.94 var(--serif);letter-spacing:.002em;word-break:normal;min-width:0;padding-bottom:1.1em}
+p{white-space:pre-line;margin:0 0 .83em}p:last-child{margin-bottom:0}
+main.single{display:block;max-width:740px}
+.single article:not([hidden]){display:block}
+.single section{padding-bottom:.83em}
+details{margin:32px auto 80px;max-width:960px;border-top:1px solid var(--line);padding:23px 0}
+summary{font-weight:700;cursor:pointer;color:var(--accent);font-size:16px}
+h3{font-size:17px;color:var(--gold);margin:28px 0 8px}
+blockquote{font:18px/1.8 var(--serif);margin:8px 0 10px;padding-left:15px;border-left:2px solid var(--accent)}
+details p{color:var(--sub);line-height:1.9}
+@media(max-width:1079px){button[data-id=all]{display:none}main,header,nav,details{max-width:740px;width:90%}main{display:block}}
+@media(max-width:580px){header{padding:14px 0}header>span{display:none}header div{gap:10px}
+nav{width:96%;gap:2px;padding:8px 0}nav div{gap:2px}button,.tools button{padding:8px clamp(5px,1.8vw,10px);min-width:33px;font-size:13px}
+main{padding-top:22px}h2{font-size:21px;margin-bottom:19px}}
+@media(max-width:359px){nav{width:98%}button,.tools button{padding-inline:4px;min-width:30px}}
+@media print{.toolbar{display:none}body{background:white;color:black}h2,header *{color:black}article{break-before:page}article:first-child{break-before:auto}main,article:not([hidden]){display:block}details{break-before:page}}
+</style>
+</head>
+<body>
+<header><div><span class="seal" aria-hidden="true">江<br>湖</span><h1><small>강호군웅록</small>1화 도입부 · 문체 비교</h1></div><span>작가용 시안　/　원고와 별도 보관</span></header>
+<div class="toolbar">
+<nav aria-label="읽기 설정">
+<div id="modes" role="group" aria-label="비교 방식">
+<button data-id="all">나란히</button><button data-id="A">A</button><button data-id="B">B</button><button data-id="C">C</button><button data-id="D">D</button><button data-id="original">원문</button>
+</div>
+<div class="tools"><button id="down" aria-label="글자 작게">가−</button><button id="up" aria-label="글자 크게">가＋</button><button id="light">밝게</button></div>
+</nav>
+</div>
+<main>
+<article id="A" aria-label="A"><h2>A</h2>
+<section><p>손책을 옥에 가둬야 손책이 산다.</p><p>우리 반 애들도 두 번만 설명해 주면 알아들을 이치를 천하의 주유가 알아먹질 못했다.</p><p>뭐, 설명을 해 본 적은 없다. 이놈의 삼국지 게임에 ‘귀댁 주공께서 나가시면 또 사냥을 가실 것 같으니 당분간 저희 집에 모시겠습니다’ 따위의 외교 문서가 있어야지.</p><p>어느새 모니터 속 강이 주유가 몰고 온 배로 새까맸다.</p><p>“그래, 데려가라. 나야 속이 다 시원하지.”</p><p>석방을 눌렀다.</p><p>금창약도 한 통 들려 보냈다.</p><p>……그거 나 다치면 쓰려고 아껴 둔 건데.</p><p>손책이 성문을 나서고 주유가 뱃머리를 돌렸다. 자, 이제 나도 마음 편히 천하 통일이나 좀 해 볼까.</p><p>딱 한 달 넘겼다.</p><p>[사냥을 나갔던 손책이 자객의 습격을 받았습니다.]</p><p>[손책이 사망했습니다.]</p><p>“거봐, 이 자식아. 내가 뭐랬어.”</p><p>아, 이쪽에도 말을 안 했구나.</p></section>
+<section><p>저장 파일을 불러왔다. 섣달 초하루. 손책은 도로 내 옥에, 주유는 도로 내 집 앞에.</p><p>모니터 왼쪽에 붙여 둔 노란 쪽지에 바를 정 자의 마지막 획을 그었다. 다섯 번째. 그 밑에다 적었다.</p><p>‘약까지 들려 보내도 죽음.’</p><p>누가 결과만 쓰래? 어디서부터 잘못됐는지 찾아서 쓰랬지.</p><p>우리 반 애들 오답 노트에 내가 허구한 날 적어 주는 말이다. 그런데 일요일 밤에 담임이란 놈이 이 모양으로 써 놓은 쪽지가 벌써 여섯 장이다.</p></section>
+<section><p>사실 어디서부터 잘못됐는지는 나도 안다.</p><p>내 이름 내걸고 군주 노릇 좀 해 보겠다는데 옆집 손책이 자꾸 성을 내놓으라기에, 하나 내줬다. 미끼로.</p><p>제일 앞에서 뛰어들어 오더라.</p><p>뒤따라오는 놈들하고 갈라놓고 사흘 밤을 싸워 겨우 잡았다. 내가 만세를 부르자 윗집 개가 따라 짖고, 아래층에선 천장을 두들겼다.</p><p>[참수하시겠습니까?]</p><p>여기다.</p><p>밧줄에 묶인 놈이 이가 다 보이게 웃고 있었다. 나더러 성을 내놓으랄 때도 저 낯짝이더니. 얼굴 그림 한 장 참 알뜰하게도 써먹네.</p><p>“넌 좀 더 살아 봐야 되는데.”</p><p>어릴 때 이놈이 죽는 게 하도 기가 막혀서 삼국지 책장을 거꾸로 넘겨 본 사람이다, 내가. 이제 좀 큰물에서 놀겠다 싶은데 그 자리에 동생이 떡하니 앉아 있길래, 혹시 두 장을 한꺼번에 넘겼나 하고.</p><p>그러니 어쩌겠나. 풀어 줬지.</p><p>그땐 딱 한 번만 봐줄 생각이었다.</p></section>
+</article>
+<article id="B" aria-label="B"><h2>B</h2>
+<section><p>“사냥만 가지 마.”</p><p>모니터 속 손책은 이가 다 보이게 웃고 있었다.</p><p>“그거 하나면 돼.”</p><p>손책을 살려 두려고 옥에 가둔 사이, 주유가 그를 데리러 왔다. 강에 빈자리가 없을 만큼 배를 끌고.</p><p>나는 마우스를 쥐었다. 석방에 화살표를 올려놓고도 검지가 잘 굽혀지지 않았다.</p><p>“잠깐.”</p><p>물건 목록을 열었다. 맨 아래에 아껴 둔 금창약이 있었다. 한 통을 골랐다.</p><p>“이것도 가져가.”</p><p>손책이 성문을 나섰다. 주유의 배들이 돌아섰다.</p><p>한 달을 넘겼다.</p><p>[사냥을 나갔던 손책이 자객의 습격을 받았습니다.]</p><p>“약.”</p><p>손책의 얼굴을 눌렀다.</p><p>“아까 준 거…….”</p><p>[손책이 사망했습니다.]</p><p>한 번 더 누르자 부고와 함께 손책의 얼굴이 사라졌다.</p></section>
+<section><p>나는 저장 파일을 불러왔다.</p><p>섣달 초하루.</p><p>포로 명단을 열었다. 손책.</p><p>강 위의 배를 눌렀다. 주유.</p><p>둘 다 있었다.</p><p>펜을 들었다. 모니터 왼쪽의 노란 쪽지에 가로획 하나를 보태니 바를 정 자가 됐다. 다섯 번째.</p><p>‘약까지 들려 보내도 죽음.’</p><p>‘죽음’ 밑에 줄을 긋다가 멈췄다.</p><p>“답에다 긋지 말고. 어디서 틀렸는지 찾아서 거기다 그어.”</p><p>우리 반 애들한테 매번 하던 소리였다.</p><p>일요일 밤, 나는 삼국지 게임을 하며 쓴 쪽지 여섯 장을 책상에 차례로 펴 놓았다.</p></section>
+<section><p>처음엔 내 이름을 단 군주로 천하를 통일해 볼 생각이었다. 이웃한 손책이 걸핏하면 성을 내놓으라기에 성 하나를 비워 두었다. 그가 맨 앞에 서서 들어왔다. 뒤를 끊고 사흘 밤을 싸웠다.</p><p>“잡았다!”</p><p>윗집에서 개가 짖었다. 아래층에서 천장을 두드리는 소리가 났다. 나는 한 손으로 입을 틀어막고 포로 명단을 열었다.</p><p>[참수하시겠습니까?]</p><p>입을 틀어막고 있던 손이 슬그머니 턱으로 내려갔다.</p><p>포승에 묶인 채 웃는 얼굴. 내게 성을 내놓으라고 할 때도 저렇게 웃었다. 이 게임에선 장수 하나에 얼굴도 하나였다.</p><p>“넌 좀 더 살아 봐야 되는데.”</p><p>어릴 때 읽은 삼국지에서 손책은 한창 강남 땅을 넓혀 가던 참이었다. 몇 장 뒤에는 그가 죽고 동생이 그 자리에 앉아 있었다.</p><p>나는 앞장을 들춰 두 장이 붙었나 종이 귀퉁이를 비벼 봤다. 그 앞장도, 그 앞장도.</p><p>“……가라.”</p><p>마우스 화살표가 참수에서 석방으로 옮겨 갔다.</p><p>그때는 검지가 쉽게 굽혀졌다.</p></section>
+</article>
+<article id="C" aria-label="C"><h2>C</h2>
+<section><p>손책을 살려 보겠다고 내가 맨 처음 한 일은 검지 끝에 침을 묻히는 것이었다.</p><p>어른이 되고도 그 사내의 목숨을 두고 한참이나 손가락 하나를 까딱하지 못한 밤이 있었다.</p><p>모니터 속을 가로지르는 푸른 강이 한쪽 기슭에서부터 차츰 검어졌다. 주유의 배들이었다.</p><p>나는 손책을 살리겠다고 내 성의 옥에 그를 가두었고, 주유는 제 벗을 살리겠다고 저 많은 배를 이끌고 강을 건너왔다.</p><p>“잘 데려가게.”</p><p>아껴 두었던 금창약 한 통을 들려 보내기로 하고 마우스에 손을 얹었다. 검지 끝에서 단추 하나가 얕게 가라앉았다. 그만한 힘으로 성문이 열리고, 강을 메운 배들이 일제히 뱃머리를 돌렸다.</p><p>한 번 더 눌렀다. 한 달이 갔다.</p><p>[사냥을 나갔던 손책이 자객의 습격을 받았습니다.]</p><p>[손책이 사망했습니다.]</p><p>손끝에 힘이 풀렸다.</p></section>
+<section><p>저장해 둔 섣달 초하루로 돌아갔다. 죽은 이는 도로 옥에 들고 그 벗은 여전히 강 위에 있었다.</p><p>모니터 왼편 노란 쪽지에 펜을 대었다. 맨 아래에 한 획을 그어 바를 정 자를 채웠다. 다섯 번째였다.</p><p>‘약까지 들려 보내도 죽음.’</p><p>틀린 곳을 찾아 적어 두라고, 나는 교실에서 아이들에게 곧잘 이르곤 했다. 그 말을 가장 착실하게 지킨 건 나였을 것이다. 일요일 밤이 이슥하도록 담임이란 사람이 삼국지 게임 한 판을 두고 쪽지 여섯 장을 들춰 보고 있었으니.</p></section>
+<section><p>처음엔 내 이름을 단 군주로 천하를 얻어 볼 요량이었다. 번번이 성을 내놓으라며 강을 건너오는 이웃이 있기에, 성 하나를 비워 덫을 놓았다. 맨 먼저 그 안에 들어선 이가 손책이었다.</p><p>뒤를 끊고 사흘 밤을 싸워 그를 잡던 순간, 내가 어찌나 크게 소리를 질렀던지 윗집에선 개가 짖고 아래층에선 천장을 두드렸다.</p><p>[참수하시겠습니까?]</p><p>턱을 괴고 오래도록 그 얼굴을 들여다보았다.</p><p>포승에 묶인 젊은이가 이를 드러내고 웃었다. 장수마다 얼굴 그림을 한 장씩만 그려 놓은 게임이라, 나더러 성을 내라 할 적의 웃음이 목에 칼이 들어온 이 마당에도 고스란히 남아 있었다.</p><p>“넌 좀 더 살아 봐야 되는데.”</p><p>어린 날 처음 삼국지를 읽었을 때도 그랬다. 방금까지 강남을 휩쓸던 사내가 죽고 벌써 그 자리에 아우가 앉아 있기에, 나는 침 묻은 손끝으로 지나온 책장들을 한 장씩 비벼 보았다.</p><p>어디 두 장이 붙어 있지나 않을까. 그 사이에, 아직 손책이 살아 있는 한 장이 더 있지나 않을까.</p><p>얇은 종이가 손끝에 밀려 구겨지기만 했다.</p><p>이번엔 손끝에 힘을 주었다.</p><p>손책을 놓아주었다.</p></section>
+</article>
+<article id="D" aria-label="D"><h2>D</h2>
+<section><p>어릴 적 내가 읽던 삼국지에서 손책이 죽는 대목은 눈을 감고도 찾을 수 있었다.</p><p>책을 덮고 엄지로 모서리를 죽 훑어 내리다 보면 유독 한 군데, 보풀이 인 종이가 손끝에 걸렸다. 거길 펼치면 어김없이 그 사내가 죽었다.</p><p>어른이 되어서는 그 대목을 제법 오래 미룰 수 있게 되었다.</p><p>손책을 잡아다 옥에 가둬 놓으면 됐다.</p><p>문제는 그놈에게 벗이 하나 있었다는 거다.</p><p>모니터 속 푸른 강이 저쪽 기슭에서부터 차츰 검어지고 있었다. 주유가 몰고 온 배들이었다. 나는 손책을 살리겠다고 옥에 가뒀고, 주유는 손책을 살리겠다고 그 옥을 부수러 왔다.</p><p>세상에 나하고 이만큼 뜻이 잘 맞는 사람이 또 있을까 싶었다.</p><p>“그래, 네가 나보다 친하다.”</p><p>나는 석방을 눌렀다. 아껴 두었던 금창약도 한 통 들려 보냈다.</p><p>손책이 성문을 나서자 강을 메운 배들이 일제히 뱃머리를 돌렸다. 마우스를 한 번 더 누르니 한 달이 흘렀다.</p><p>[사냥을 나갔던 손책이 자객의 습격을 받았습니다.]</p><p>[손책이 사망했습니다.]</p></section>
+<section><p>나는 마우스에서 손을 떼고 검지 끝을 엄지로 한참 문질렀다.</p><p>저장해 둔 섣달 초하루를 불러왔다. 손책은 도로 내 옥에, 주유는 도로 내 성 앞에 있었다.</p><p>모니터 왼편의 노란 쪽지에 한 획을 보태 바를 정 자를 채웠다. 다섯 번째였다.</p><p>‘약까지 들려 보내도 죽음.’</p><p>“어디서부터 잘못됐는지 찾아오랬더니 틀린 답을 또 써 왔네. 다시 해 와.”</p><p>우리 반 애들 오답 노트를 보며 내가 곧잘 하던 소리다.</p><p>일요일 밤, 책상에 늘어놓은 노란 쪽지 여섯 장을 한 장씩 검사해 보았다.</p><p>담임은 여섯 장 다 다시 해 와야 했다.</p></section>
+<section><p>처음 삼국지 게임을 켤 때만 해도 내 이름으로 천하나 한번 통일해 보자는 소박한 뜻이 있었다.</p><p>강 건너 손책이 툭하면 성을 내놓으라기에 소원대로 하나 비워 주었다. 신이 나서 맨 앞에서 달려든 놈의 뒤를 끊고 사흘 밤을 싸웠다.</p><p>마침내 손책을 잡고 내가 만세를 부르자 윗집 개가 짖고 아래층에서 천장을 두드렸다.</p><p>[참수하시겠습니까?]</p><p>나는 조용히 턱을 괴었다.</p><p>포승에 묶인 손책이 이가 다 보이게 웃고 있었다. 장수마다 얼굴 그림이 한 장뿐인 게임이라, 내게 성을 내놓으라던 놈이 제 목을 내놓게 된 마당에도 저리 환했다.</p><p>“넌 좀 더 살아 봐야 되는데.”</p><p>어릴 적엔 틀림없이 내가 두 장을 한꺼번에 넘긴 줄 알았다. 방금까지 주유와 둘이서 강남을 그리 신나게 휩쓸던 사내가 벌써 죽고 그 자리에 동생이 앉아 있다니.</p><p>손끝에 침을 묻혀 책장 귀퉁이를 살살 비볐다. 붙은 두 장이 떨어지면 그 안쪽엔 틀림없이 저 둘이 또 무슨 일을 저질렀는지 빼곡하게 적혀 있을 터였다.</p><p>나중엔 종이에 입술을 바짝 대고 후후 불어 보기까지 했다.</p><p>끝내 한 장이었다.</p><p>“한 장만 더 보자.”</p><p>나는 손책을 놓아주었다.</p></section>
+</article>
+<article id="original" aria-label="원문"><h2>원문</h2>
+<section><p>손책을 살리려고 옥에 가뒀더니, 주유가 나를 죽이러 왔다.</p><p>“거, 나도 웬만하면 돌려보내고 싶은데.”</p><p>강을 새까맣게 덮은 배들을 보고 있자니 한숨이 다 나왔다.</p><p>그래, 데려가라.</p><p>마우스로 석방을 누르고, 아껴 뒀던 금창약까지 한 통 딸려 보냈다. 손책이 성문을 나서자 그제야 주유의 배들이 뱃머리를 돌렸다.</p><p>자, 이제 잘 봐라. 네 친구가 뭘 하나.</p><p>딸깍.</p><p>한 달을 넘겼다.</p><p>[사냥을 나갔던 손책이 자객의 습격을 받았습니다.]</p><p>“이거 보라고.”</p><p>[손책이 사망했습니다.]</p><p>아이고, 이 화상아.</p></section>
+<section><p>나는 손책의 얼굴 위에 뜬 부고를 치우고 조금 전의 저장 파일을 불러왔다.</p><p>섣달 초하루.
+손책은 다시 우리 집 옥에, 주유는 다시 우리 집 앞에.</p><p>그리고 나는 모니터 왼쪽에 붙여 둔 노란 쪽지에 바를 정(正) 자의 마지막 획을 그었다.</p><p>다섯 번.</p><p>그 밑에 깨알같이 썼다.</p><p>‘약까지 들려 보내도 죽음.’</p><p>책상 위에 널브러진 쪽지가 벌써 여섯 장이었다.</p><p>애들이 내 책상을 봤으면 기가 찼을 거다. 틀린 문제를 다시 풀 때는 꼭 어디서부터 잘못됐는지 써 보라던 담임이 일요일 밤에 삼국지 게임을 하면서 이러고 앉아 있으니.</p></section>
+<section><p>사실 맨 처음엔 천하를 통일할 생각이었다.</p><p>내 이름을 붙인 군주로 시작해서 남의 집 논밭을 다 내 걸로 만들어 보자. 모처럼 원대한 뜻을 품었건만 하필 이웃이 손책이었다.</p><p>남들은 쌀이 없어 봄까지 어떻게 버티나 하고 있는데 이 자식은 눈만 뜨면 강을 건너와서 땅을 내놓으란다.</p><p>하도 열이 받아서 성 하나를 통째로 미끼로 던졌다.</p><p>들어오더라.</p><p>제일 앞에서.</p><p>뒤따라오던 놈들하고 갈라놓은 뒤 사흘 밤을 싸워 겨우 잡았다. 밧줄에 묶인 손책이 모니터 가득 떴을 땐 나도 모르게 소리를 질렀다. 윗집에서 개가 짖고 아래층에서 천장을 두들겼다.</p><p>그랬는데.</p><p>[참수하시겠습니까?]</p><p>이걸 못 누르겠는 거다.</p><p>턱을 괴고 한참이나 쳐다봤다. 이놈은 잡혀서도 뭐가 그리 좋은지 이가 다 보이게 웃고 있었다. 장수마다 얼굴 그림이 딱 한 장씩이라, 나한테 성을 내놓으라고 할 때도 저 얼굴이긴 했다.</p><p>“넌 좀 더 살아 봐야 되는데.”</p><p>어릴 때 삼국지를 읽다가 손책이 죽는 대목에서 책장을 거꾸로 한 장씩 넘겨 본 적이 있다.</p><p>혹시 내가 두 장을 한꺼번에 넘겼나 싶어서.</p><p>아버지가 남긴 부하 몇을 데리고 일어나 제 또래 친구랑 둘이서 강남 땅을 그리 신나게 휩쓸더니.</p><p>이제 슬슬 큰물에서 노는 꼴 좀 보겠구나 했는데, 어느새 동생이 그 자리에 앉아 있었다.</p><p>그 뒤로 한동안은 손권이 뭘 잘해도 영 마음에 안 들었다.</p><p>걔가 뭘 잘못했다고.</p><p>그러니 기껏 잡아 놓고도 내 손으로 목을 벨 수가 있나. 풀어 줬다.</p></section>
+</article>
+</main>
+<details>
+<summary>네 문체의 차이 읽기</summary>
+<h3>A · 능청스러운 속말</h3>
+<blockquote>“거봐, 이 자식아. 내가 뭐랬어.”</blockquote>
+<p>주유에게 설명하지 않았다는 첫 변명이 손책에게도 돌아온다. 교사가 자기 오답을 찾아가는 과정에서 웃음이 난다. 부고를 읽고 느낀 아쉬움은 뒤의 회상에서야 드러난다.</p>
+<h3>B · 대화와 행동</h3>
+<blockquote>둘 다 있었다.</blockquote>
+<p>다시 불러온 게임에서 두 사람의 이름을 하나씩 짚는다. 처음 풀어 줄 때와 다섯 번째에 달라진 손가락의 움직임이 그사이 쌓인 망설임을 보여 준다. 독자가 짧은 대사 사이의 침묵을 어떻게 읽는지가 중요하다.</p>
+<h3>C · 감각을 따라가는 회고</h3>
+<blockquote>그 사이에, 아직 손책이 살아 있는 한 장이 더 있지나 않을까.</blockquote>
+<p>종이를 비비던 아이와 마우스를 누르는 어른을 같은 손끝으로 잇는다. 첫 문장의 뜻은 마지막에 풀린다. 끝까지 그 여운이 남는지, 중간에 문장이 무겁게 느껴지는지 살펴보기 좋다.</p>
+<h3>D · 회고에 스민 능청스러운 속말</h3>
+<blockquote>“그래, 네가 나보다 친하다.”</blockquote>
+<p>주유에게 친구 자리를 양보하는 시늉을 하면서도 금창약까지 챙겨 보낸다. 부고가 뜨면 말이 멎고, 마우스에서 뗀 손가락을 문지르는 버릇이 어린 시절의 책장으로 이어진다. 첫머리의 보풀이 왜 생겼는지는 마지막에 가서야 알 수 있다.</p>
+</details>
+<script>
+const root=document.documentElement, main=document.querySelector('main'), modeButtons=document.querySelectorAll('[data-id]'), pages=Array.from(main.children);
+const narrow=matchMedia('(max-width:1079px)'), bar=document.querySelector('.toolbar');
+const byId=id=>document.getElementById(id);
+let mode=narrow.matches?'D':'all',size=18;
+function change(id){
+ const top=bar.offsetHeight+10, current=pages.find(a=>!a.hidden);
+ const rows=current.querySelectorAll('section');
+ let at=-1,ratio=0;
+ for(let i=0;i<rows.length;i++){
+  const r=rows[i].getBoundingClientRect();
+  if(r.top<=top&&r.bottom>top){at=i;ratio=(top-r.top)/r.height}
+ }
+ mode=id;
+ main.classList.toggle('single',mode!=='all');
+ for(const a of pages)a.hidden=mode==='all'?a.id==='original':a.id!==mode;
+ for(const b of modeButtons)b.setAttribute('aria-pressed',String(b.dataset.id===mode));
+ if(at>=0){
+  const r=pages.find(a=>!a.hidden).querySelectorAll('section')[at].getBoundingClientRect();
+  window.scrollBy(0,r.top+r.height*ratio-top)
+ }else if(main.getBoundingClientRect().top<top)window.scrollTo(0,0);
+}
+for(const b of modeButtons)b.onclick=()=>change(b.dataset.id);
+narrow.addEventListener('change',()=>{if(narrow.matches&&mode==='all')change('D')});
+function zoom(step){
+ size=Math.min(26,Math.max(15,size+step));
+ root.style.setProperty('--size',size+'px');
+ byId('down').disabled=size===15;byId('up').disabled=size===26
+}
+byId('down').onclick=()=>zoom(-1);
+byId('up').onclick=()=>zoom(1);
+byId('light').onclick=e=>{e.currentTarget.textContent=root.classList.toggle('light')?'어둡게':'밝게'};
+change(mode);
+</script>
+</body>
+</html>

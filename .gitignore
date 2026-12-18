@@ -1,0 +1,17 @@
+# 집필실이 자동 생성하는 백업과 실행 상태
+/백업/
+/작업/보존/
+/.studio.lock
+/.studio.port
+*.new
+*.tmp
+
+# 로컬 개발 환경과 테스트 자료
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+/output/playwright/
+.DS_Store
+Thumbs.db

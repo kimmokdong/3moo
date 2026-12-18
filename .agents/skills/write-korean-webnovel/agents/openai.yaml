@@ -1,0 +1,4 @@
+interface:
+  display_name: "한국 웹소설 연재 작가"
+  short_description: "한국어 웹소설의 회차 구성·집필·문체 실험·연속성 검토와 다음 화 인계"
+  default_prompt: "$write-korean-webnovel 로 다음 한 화를 집필하고 독자가 얻은 재미와 남은 궁금증, 인물과 복선의 변화를 기록해 줘."

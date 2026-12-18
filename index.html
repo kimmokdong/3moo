@@ -1,0 +1,45 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>강호군웅록 · 작가용 열람본</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f2ea;color:#233b35;font:15px/1.8 "Malgun Gothic",sans-serif;word-break:keep-all}header{background:#163f37;color:#fff;padding:18px 5%;font:700 19px serif}main{max-width:900px;margin:auto;padding:18px}aside{border:1px solid #e0cbb4;background:#fff6e7;padding:15px;border-radius:9px}select,button{border:1px solid #bdcabe;padding:10px;background:#fffef9;color:#21493e;border-radius:6px;max-width:100%;font:inherit}button{cursor:pointer}article{border-radius:12px;padding:4%;background:#fffef9;margin:14px 0;border:1px solid #dbdbcf}h1{font-size:22px;margin:0}p{white-space:pre-wrap}#paper{font:18px/2 "Batang",serif;overflow-wrap:anywhere}small{color:#727669}nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:14px 0}summary{cursor:pointer}details{padding:12px 0}hr{border:none;border-top:1px solid #e0e3d9}
+#darkMode{display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap}
+#darkMode span{display:flex;align-items:center;width:30px;height:17px;padding:3px;border-radius:99px;background:#75827e}
+#darkMode span::before{content:"";width:11px;height:11px;background:#fff;border-radius:50%}
+#darkMode[aria-pressed=true] span{background:#94e0c5}
+#darkMode[aria-pressed=true] span::before{transform:translateX(13px);background:#0b3025}
+@media(prefers-reduced-motion:no-preference){#darkMode span::before{transition:transform .15s}}
+#darkMode{margin-left:auto}
+:root.dark{color-scheme:dark}
+.dark body,.dark article,.dark #paper{background:black;color:white}
+.dark header,.dark aside,.dark select,.dark button{background:#101916;color:white}
+.dark :is(aside,article,hr,button,select){border-color:#394741}
+.dark button:enabled:hover{background:#23352e}
+.dark small{color:#b7bfbc}
+button:disabled{opacity:.5;cursor:default}
+@media(max-width:580px){nav select{flex-basis:100%;order:-1}nav button{padding:7px;font-size:13px}}
+</style>
+<header>江湖　강호군웅록　·　작가용 열람본</header><main>
+<aside>자동 저장과 피드백은 폴더의 <strong>집필실 열기.cmd</strong>를 실행하세요. 이 파일은 마지막으로 생성한 시점의 사본입니다. 계획과 비공개 설정이 포함되어 있습니다.</aside>
+<nav><button id="prev">이전 화</button><select id="sel" aria-label="회차"></select><button id="next">다음 화</button><button id="darkMode" type="button" aria-pressed="false">다크 모드<span aria-hidden="true"></span></button></nav>
+<article><h1 id="head"></h1><p id="guide"></p><hr><p id="paper"></p><details><summary>집필 노트</summary><p id="notes"></p></details></article>
+<article><h1>작품 자료</h1><div id="data"></div></article></main>
+<script type="application/json" id="seed">SEED</script>
+<script>
+const el=id=>document.getElementById(id),d=JSON.parse(el('seed').textContent),list=d.원고,sel=el('sel');
+const line=r=>Object.entries(r).filter(([k,v])=>v&&typeof v==='string'&&k!=='id').map(([k,v])=>k+'　'+v).join('\n');
+const darkMode=el('darkMode');
+function setDarkMode(on){
+ document.documentElement.classList.toggle('dark',on);
+ darkMode.setAttribute('aria-pressed',String(on))
+}
+try{setDarkMode(localStorage.getItem('gh03.darkMode')==='on')}catch{}
+darkMode.onclick=()=>{
+ const on=!document.documentElement.classList.contains('dark');
+ setDarkMode(on);
+ try{localStorage.setItem('gh03.darkMode',on?'on':'off')}catch{}
+};
+list.forEach((r,i)=>sel.add(new Option(r.화+'화 · '+r.장+' / '+r.상태,i)));
+function show(i){const r=list[i];if(!r)return;sel.value=i;el('head').textContent=r.화+'화　'+r.장;el('paper').textContent=r.본문||'아직 집필 전입니다.';el('guide').textContent=r.지시;el('notes').textContent=line({...r,본문:'',지시:''});el('prev').disabled=!i;el('next').disabled=i===list.length-1}
+sel.onchange=()=>show(+sel.value);el('prev').onclick=()=>show(+sel.value-1);el('next').onclick=()=>show(+sel.value+1);show(0);
+for(const name of ['플롯','인물','세계관','장소','연표','복선','지식','검토','근거']){
+const box=document.createElement('details'),label=document.createElement('summary'),p=document.createElement('p');label.textContent=name+' · '+d[name].length;p.textContent=d[name].map(line).join('\n\n');box.append(label,p);el('data').append(box)}
+</script></html>
